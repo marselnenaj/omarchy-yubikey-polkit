@@ -1,14 +1,13 @@
 {
   "repository": "https://github.com/marselnenaj/omarchy-yubikey",
-  "ref": "v0.6.5",
+  "ref": "v0.6.6",
   "sourceDirectory": "plugins/yubikey.polkit",
   "sha256": {
-    "manifest.json": "b6d58c22123a6bc0aed3abca908d0e12d0af653cfb1a7673b650963929f76b80",
-    "PolkitAgent.qml": "4ec487914c6d68bba219da122524c8a2b4a8dad3b87681b92bd3645ad9f46e58",
     "KeyPromptPane.qml": "70198a40a16a4a9ca44384071e3ae3f51199463257471f73e0218fd897f53065",
+    "Locale.js": "817da8fc3185c7c09e36d1d18fe0099be6f9af7dfb9aa7eecf6ed14d90727ea0",
+    "PolkitAgent.qml": "4ec487914c6d68bba219da122524c8a2b4a8dad3b87681b92bd3645ad9f46e58",
     "PolkitModel.js": "c4b46eb343beb667482634a0a522e2f0ee2f610a203fa46af536b442ae39e3d6",
     "Translations.qml": "cf565bf9301bee026b0177c353c8fa8ca0a0277a9a9812a2838e2147c38f55ef",
-    "Locale.js": "817da8fc3185c7c09e36d1d18fe0099be6f9af7dfb9aa7eecf6ed14d90727ea0",
     "i18n/ar.json": "6944c93c532676892890ede742c3a7146b1d6393614db250ffd5900093d61bd2",
     "i18n/bg.json": "a0bb7644a3a4eccf10e1e1192be717c3a815085ef2785963b9060f12902d8fa6",
     "i18n/bn.json": "d9cefb531ed261165da0f56a89e324bf72a6a073fa251e1168c8b43505c882eb",
@@ -60,7 +59,8 @@
     "i18n/uz.json": "ed0789b4d17acc3b78d0daec777d70437c774d9ef7971ebe4f604ea965b3357f",
     "i18n/vi.json": "f8d86727bb333ece0c3e859b401033dfcc3b3fb665143abbf0139ad8e3c73eb0",
     "i18n/zh-CN.json": "d89a61adc513966b99779f6753a0757d9d1cc4f583e2c19c17a4c4924a213896",
-    "i18n/zh-TW.json": "f692d398fe434f5d52eb9ddfedd378f64fe0e87ec1c53e654e26128f66a90aa7"
+    "i18n/zh-TW.json": "f692d398fe434f5d52eb9ddfedd378f64fe0e87ec1c53e654e26128f66a90aa7",
+    "manifest.json": "db10d8dd4668716c4c93140f5567667ccf75ac3ea48054ba0d602bb1f21e242a"
   },
   "commit": "a1af9a593fa2a48435c57a31ea63f554f3b60311"
 }
